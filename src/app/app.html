@@ -1,0 +1,58 @@
+<h1>OBJETOS ASTRONÓMICOS</h1>
+<p>{{mensaje | mayusculas }}</p>
+<p>{{sms}}</p>
+
+<div class="contenedor">
+  <p>
+    El universo está compuesto por una gran variedad de 
+    objetos astronómicos, es decir, cuerpos naturales que 
+    existen en el espacio exterior. Estos abarcan desde los
+    más cercanos a la Tierra, como la Luna y los planetas del 
+    Sistema Solar, hasta las gigantescas galaxias que se 
+    encuentran a miles de millones de años luz de distancia.
+  </p>
+  <img src="../assets/intro.jpg" alt="Imagen del universo">
+</div>
+
+<h2>Datos Adicionales</h2>
+<ul>
+  <li><a href="nada">Reset</a></li>
+  <li><a routerLink="/c1">dimenciones</a></li><router-outlet></router-outlet>
+  <li><a href="https://universesandbox.com/" target="_blank">Información</a></li>
+  <li><a href="https://sky.esa.int/" target="_blank">Exploración</a></li>
+</ul>
+<h2>Clasificación de los Objetos Astronómicos</h2>
+<ol>
+  <li>Objetos dentro del Sistema Solar</li>
+  <ul>
+    <li><a routerLink="/c2">Planetas</a></li>
+    <li><a routerLink="/c3">Cometas</a></li>
+    <li><a routerLink="/c4">Satélites naturales</a></li>
+  </ul>
+  <li>Estrellas y sus estados</li>
+  <ul>
+    <li><a routerLink="/c5">Agujeros negros</a></li>
+    <li><a routerLink="/c6">Púlsares</a></li>
+    <li>Estrellas</li>
+    <ul>
+      <li><a routerLink="c6.1">Estrellas de neutrones</a></li>
+      <li><a routerLink="c6.2">Estrellas enanas</a></li>
+      <li><a routerLink="c6.3">Estrellas supergigantes</a></li>
+    </ul>
+  </ul>
+  <li>Objetos interestelares</li>
+  <ul>
+    <li><a routerLink="/c7">Cúmulos estelares</a></li>
+    <li><a routerLink="/c8">Nebulosas</a></li>
+  </ul>
+
+  <li>Estructuras a gran escala</li>
+  <ul>
+    <li><a routerLink="/c9">Galaxias</a></li>
+    <li><a routerLink="/c10">Supercúmulos</a></li>
+  </ul>
+</ol>
+<button (click) ="mostrar()">Buscar</button>
+<input [(ngModel)]="nombre" placeholder="Escribe tu nombre">
+<p>Buscando.. {{ nombre }}</p>
+
